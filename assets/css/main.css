@@ -20,8 +20,8 @@ body[a=dark] img.ioda {
     filter: invert(0);
   }
 }
-html, body {
-  background: #f3eee3;
+html, body, main.page-content, .page-content, .w {
+  background-color: #f3eee3;
 }
 
 html {
