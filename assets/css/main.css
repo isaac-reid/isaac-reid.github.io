@@ -21,7 +21,7 @@ body[a=dark] img.ioda {
   }
 }
 html, body {
-  background: white;
+  background: #f3eee3;
 }
 
 html {
@@ -112,7 +112,7 @@ img {
 
 /* Style for the main navigation container */
 .main-navigation {
-  background-color: #f8f5ee; /* Light background for the nav bar */
+  background-color: #f3eee3; /* Light ecru background for the nav bar */
   padding: 10px 0;
   margin-top: -15px; /* Add or change this line */
 }
